@@ -1,5 +1,2 @@
 streamlit
 pygame-ce
-pandas
-matplotlib
-
